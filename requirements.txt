@@ -1,1 +1,6 @@
 fastapi[all]
+python-jose[cryptography]
+passlib[bcrypt]
+typing-extensions
+python-multipart
+authlib
